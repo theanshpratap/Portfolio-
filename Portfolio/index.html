@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/bootstrap.bundle.js"></script>
+    <!-- <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            
+            <nav class="nf">
+               <h2>Portfolio</h2>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#techskill">Skills</a></li>
+                    <li><a href="#pro">Projects</a></li>
+                    <li><a href="#contact">Contacts</a></li>
+                    <i class="fa-solid fa-square-xmark" onclick="closenemu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>I'm Ansh Pratap</p>
+                <p>Software Developer</p>
+                <h1>Building<span> innovative </span><br>solutions with<span> code</span><br> and
+                    <span>creativity</span><br>
+                </h1>
+            </div>
+        </div>
+    </div>
+    <!-- about section  start-->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-2">
+                    <h1 class="sub-title">About me </h1>
+                    <p>I am a software engineer with 0 years of experience in building and maintaining high-quality
+                        software applications. I have a passion for using technology to solve real-world problems and
+                        make a positive impact on the world.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-links" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links active-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links active-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Designer</span><br>Results-oriented and able to work independently or as part of a
+                                team <br>to meet deadlines and deliver projects on time and within budget.</li>
+                            <li><span>Front-end Developer</span><br>Building engaging and interactive user<br>
+                                interfaces with passion and expertise</li>
+                            <li><span>Back-end Developer</span><br>Backend developer with 1+ months of experience
+                                <br>building scalable and reliable web applications.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Summer Training</span><br>I have Completed my Summer Traning <br>from Softpro
+                                India in year 2024</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>High School </span><br>I have completed my 10th from UP Board in year 2020.</li>
+                            <li><span>Intermediate </span><br>And I have completed my 12th from Kasganj in year 2022.
+                            </li>
+                            <li><span>Diploma</span><br>And I have pursuing my Diploma in Computer Science
+                                <br>Engineering from GP Baheri Bareilly.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- about section end -->
+    <!-- Skills Section start-->
+    <div id="techskill">
+        <div class="container">
+            <h1 style="margin-bottom: 50px;font-size: 60px;
+        font-weight: 600;">My Technical Skills</h1>
+            <div class="row tech-list">
+                <div class="col-md-4">
+                    <i class="fa-brands fa-html5"></i>
+                    <h2>Front-end Development</h2>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fa-solid fa-database"></i>
+                    <h2>Database</h2>
+                    <p>MySQL</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fa-brands fa-python"></i>
+                    <h2>Back-end Development</h2>
+                    <p>Python (Django), Java</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Skills Section end -->
+    <!-- portfolio start-->
+    <div id="pro">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="project-list">
+                <div class="project">
+                    <img src="images/shopping.png" alt="">
+                    <div class="layer">
+                        <h3>Online shopping system</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/clock.png" alt="">
+                    <div class="layer">
+                        <h3>Analog clock</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/music.png" alt="">
+                    <div class="layer">
+                        <h3>Music Player</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/amazon.png" alt="">
+                    <div class="layer">
+                        <h3>Amazon</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/spotify.png" alt="">
+                    <div class="layer">
+                        <h3>Spotify Clone</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/iim.png" alt="">
+                    <div class="layer">
+                        <h3>IIMMA Clone</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/Calcu.png" alt="">
+                    <div class="layer">
+                        <h3>Calculator</h3>
+                    </div>
+                </div>
+                <div class="project">
+                    <img src="images/facebook.png" alt="">
+                    <div class="layer">
+                        <h3>facebook Clone</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- portfolio end -->
+    <!-- contact start -->
+    <div id="contact" class="mt-5">
+        <div class="container">
+            <div class="row ">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>anshpratap982@gmail.com</p>
+                    <p><i class="fa-solid fa-address-book"></i>9634392277</p>
+                    <div class="social-icon">
+                        <a href="https://facebook.com/profile.php?id=61556149574467"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://instagram.com/the_anshpratap_/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://linkedin.com/in/ansh-pratap-579713331"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://x.com/theanshpratap/"><i class="fa-brands fa-twitter-square"></i></a>
+                        <a href="https://github.com/theanshpratap"><i class="fa-brands fa-square-github"></i></a>
+                    </div>
+                    <a href="images/Ansh CV.pdf" download class="btn btn2">Download my CV</a>
+                </div>
+                <div class="contact-right">
+                    <!-- form start -->
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="your name" required />
+                        <input type="email" name="Email" placeholder="your email" required>
+                        <input type="number" name="Number" placeholder="your contact no" required>
+                        <textarea name="Message" row="6" placeholder="your message"></textarea>
+                        <p style="text-align: center;"> <button type="submit" class="btn btn2">Submit</button></p>
+                    </form>
+
+                    <!-- form end -->
+
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- contact end -->
+    <!-- footer start -->
+    <footer style="background-color: #333; color: #fff; padding: 10px 0; text-align: center; ">
+
+        <span>&copy; 2024 All Rights Reserved.
+            Designed and Developed by Ansh Pratap</span>
+
+    </footer>
+    <!-- footer end -->
+
+
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-links");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-links");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+        function closenemu() {
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxbPECVIErNfg7g3lKVoRq0EKIASZMG9tdByL-E3f181DmN3f7bajzZI0wUfntjEGdbJg/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+
+</body>
+
+</html>
